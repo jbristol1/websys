@@ -1,0 +1,1 @@
+<img src="{{ asset('images/smooth-operators-logo.png') }}" alt="Smooth Operators POS" {{ $attributes->merge(['class' => 'h-9 w-9 object-contain']) }}>
